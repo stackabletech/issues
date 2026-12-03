@@ -162,20 +162,16 @@ assignees: ''
 > Marketing material can now reference published documentation.
 
 - [ ] Write marketing / customer oriented release summary to be published in the marketing channels
-- [ ] Update the homepage banner (as long as we have it) to point to the new release
+- [ ] Update the homepage banner to point to the new release
 - [ ] Write a blogpost / news article announcing the new release (optional)
 - [ ] Write a description of new demos for homepage/demos section
 - [ ] Announce Release on LinkedIn
 - [ ] Announce Release in Newsletter (optional)
 - [ ] Produce a release highlight video (optional)
-- [ ] Announce Release on Hacker News (optional)
 - [ ] Post an announcement in the GitHub [Discussions Announcement forum](https://github.com/stackabletech/community/discussions/categories/announcements) and make it a pinned discussion while at the same time removing the old pinned thread
 - [ ] Post an announcement in Discord
-- [ ] Post an announcement on DOK Community in the #be-shameless Channel (Ping Lars or Jim)
-- [ ] Post an announcement via OSBA (Ping Lars, <mailto:info@osb-alliance.com>)
-- [ ] Send announcement to Kubernetes Podcast (Ping Lars)
+- [ ] Post an announcement via OSBA (<mailto:info@osb-alliance.com>)
 - [ ] Send announcement to Heise
-- [ ] Ping the stackable-ionos-tech channel or anyone responsible once all tags are created
 
 ## Post-release tasks
 
